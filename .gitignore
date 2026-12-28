@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+# Not published until its licence is confirmed
+data/*.csv

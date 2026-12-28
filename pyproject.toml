@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wind-turbine-failure"
+version = "0.1.0"
+description = "Marks wind turbine generators that need an inspection, from sensor readings."
+requires-python = ">=3.11"
+dependencies = ["fastapi", "keras>=3", "numpy", "pandas", "scikit-learn", "tensorflow-cpu; sys_platform == 'linux' and platform_machine == 'x86_64'", "tensorflow; sys_platform != 'linux' or platform_machine != 'x86_64'", "uvicorn"]
+
+[project.optional-dependencies]
+demo = ["streamlit"]
+test = ["httpx", "pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

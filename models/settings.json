@@ -1,0 +1,4 @@
+{
+  "model": "batchnorm",
+  "threshold": 0.38
+}

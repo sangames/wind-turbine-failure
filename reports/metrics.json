@@ -1,0 +1,59 @@
+{
+  "chosen": "batchnorm",
+  "validation": {
+    "plain": {
+      "threshold": 0.33,
+      "recall": 0.9099,
+      "precision": 0.9619,
+      "f2": 0.9199,
+      "average_precision": 0.9216,
+      "failures_caught": 202,
+      "failures_missed": 20,
+      "false_alarms": 8,
+      "healthy_passed": 3770
+    },
+    "dropout": {
+      "threshold": 0.11,
+      "recall": 0.9189,
+      "precision": 0.9533,
+      "f2": 0.9256,
+      "average_precision": 0.9262,
+      "failures_caught": 204,
+      "failures_missed": 18,
+      "false_alarms": 10,
+      "healthy_passed": 3768
+    },
+    "batchnorm": {
+      "threshold": 0.38,
+      "recall": 0.9144,
+      "precision": 0.9807,
+      "f2": 0.9269,
+      "average_precision": 0.9303,
+      "failures_caught": 203,
+      "failures_missed": 19,
+      "false_alarms": 4,
+      "healthy_passed": 3774
+    },
+    "class_weights": {
+      "threshold": 0.79,
+      "recall": 0.9144,
+      "precision": 0.9531,
+      "f2": 0.9219,
+      "average_precision": 0.9311,
+      "failures_caught": 203,
+      "failures_missed": 19,
+      "false_alarms": 10,
+      "healthy_passed": 3768
+    }
+  },
+  "test": {
+    "recall": 0.8723,
+    "precision": 0.9572,
+    "f2": 0.8881,
+    "average_precision": 0.8948,
+    "failures_caught": 246,
+    "failures_missed": 36,
+    "false_alarms": 11,
+    "healthy_passed": 4707
+  }
+}
